@@ -1,0 +1,6 @@
+require_relative '..\eval_story\validators\format_validator.rb'
+require_relative '..\eval_story\validators\length_validator.rb'
+require_relative '..\eval_story\validators\numericality_validator.rb'
+require_relative '..\eval_story\validators\presence_validator.rb'
+require_relative '..\eval_story\validators\range_validator.rb'
+require_relative '..\eval_story\validators\uniqueness_validator.rb'
